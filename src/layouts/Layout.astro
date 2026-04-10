@@ -1,0 +1,28 @@
+---
+import "@styles/global.css";
+import { site } from "@/config";
+import Head from "@/components/layout/Head.astro";
+import Navbar from "@/components/layout/Navbar.astro";
+import Footer from "@/components/layout/Footer.astro";
+
+const { title, description = site.description, image } = Astro.props;
+const pageTitle = title ? `${title} | ${site.name}` : site.name;
+---
+
+<html lang={site.language}>
+  <head>
+    <Head
+      title={pageTitle}
+      description={description}
+      canonicalUrl={site.url + Astro.url.pathname.toString()}
+      image={image}
+    />
+  </head>
+  <body>
+    <Navbar />
+    <main role="main">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
