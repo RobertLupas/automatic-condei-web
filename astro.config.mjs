@@ -9,7 +9,31 @@ export default defineConfig({
     {
       name: 'Inter',
       cssVariable: '--font-inter-runtime',
-      provider: fontProviders.google(),
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            src: ['@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'],
+            weight: '100 900',
+            style: 'normal',
+          },
+          {
+            src: ['@fontsource-variable/inter/files/inter-latin-wght-italic.woff2'],
+            weight: '100 900',
+            style: 'italic',
+          },
+          {
+            src: ['@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2'],
+            weight: '100 900',
+            style: 'normal',
+          },
+          {
+            src: ['@fontsource-variable/inter/files/inter-latin-ext-wght-italic.woff2'],
+            weight: '100 900',
+            style: 'italic',
+          },
+        ],
+      },
     },
   ],
   vite: {
