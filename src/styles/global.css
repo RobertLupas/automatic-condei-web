@@ -4,3 +4,7 @@
     --font-inter: var(--font-inter-runtime);
     --font-times: 'Times New Roman', Times, serif;
 }
+
+:root {
+    color-scheme: light dark;
+}
