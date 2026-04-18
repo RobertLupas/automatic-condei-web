@@ -27,7 +27,6 @@ import editions from "@/assets/data/editions.json";
         </section>
 
         <div class="space-y-6 mb-6">
-            <div class="w-full h-px bg-linear-to-b via-amber-300/30"></div>
             {
                 editions
                     .filter(
@@ -35,6 +34,7 @@ import editions from "@/assets/data/editions.json";
                             e.year !== Math.max(...editions.map((e) => e.year)),
                     )
                     .map((edition) => (
+                        <div class="w-full h-px bg-linear-to-b via-amber-300/30"></div>
                         <section class="space-y-6">
                             <h2 class="text-3xl lg:text-5xl font-bold">
                                 {edition.year}
