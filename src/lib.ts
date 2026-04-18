@@ -10,7 +10,7 @@ export default function trimToLimit(str: string, maxLength: number = 400): strin
 }
 
 const coverImages = import.meta.glob<{ default: ImageMetadata }>(
-    "@/assets/covers/*.webp",
+    "./assets/covers/*.webp",
     { eager: true },
 );
 
