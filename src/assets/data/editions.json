@@ -4,9 +4,10 @@
         "edition": "29-30",
         "title": "Diversitate culturală",
         "description": "În această ediție, explorăm bogăția diversității culturale care ne înconjoară. De la tradiții și obiceiuri unice până la perspective variate asupra lumii, această temă ne invită să celebrăm și să înțelegem mai bine diferențele care ne fac unici. Descoperiți povești fascinante, interviuri captivante și articole care evidențiază frumusețea diversității culturale în toate formele sale.",
+        "color": "blue",
         "chiefEditors": [
-            "Robert Lupaș",
-            "Hâlma Matei"
+            "Robert-Șerban Lupaș, XI A",
+            "Matei-Alexandru Hâlma, XI A"
         ],
         "team": [
             {
@@ -77,9 +78,10 @@
         "edition": "27-28",
         "title": "O călătorie spre noi înșine",
         "description": "Poate cineva să afirme faptul că se cunoaște pe sine în totalitate? Oare vom putea vreodată să ajungem în acel punct? În fiecare zi, suntem o altă variantă a celei de ieri, poate mai bună, poate mai puțin bună, însă fiecare variantă a noastră face parte din puzzle-ul complicat care ne reprezintă. Fiecare dintre noi poartă în sine un labirint – o rețea de gânduri, emoții, temeri și aspirații. Uneori, pare întunecat și copleșitor.  Însă, indiferent de cât de complicat pare drumul, explorarea acestuia este o călătorie care ne îmbogățește și ne apropie de esența noastră. Este o căutare care necesită curaj, dar care aduce claritate și liniște. Fie că alegem să ne exprimăm prin artă, să scriem, să medităm sau să discutăm cu prietenii, fiecare act de introspecție ne ajută să înțelegem mai bine cine suntem. Tema acestui număr al revistei noastre, “Explorarea labirintului interior”, este o invitație să ne conectăm cu ceea ce suntem cu adevărat în acest moment. Astfel, dorim să sprijinim cititorii în a accepta persoana care sunt ei acum, cu bune și cu rele, cât și pe cei din jurul lor. Prin paginile acestei reviste, veți găsi povești despre curajul de a explora, despre întrebările care ne frământă și despre răspunsurile care se ascund în adâncul nostru. Sperăm ca fiecare articol, poezie sau ilustrație să vă inspire să faceți primul pas în propria călătorie interioară. Labirintul interior nu este un loc din care să ieșim, ci unul pe care să-l descoperim. Așadar, hadeți să pășim împreună, cu inima deschisă, în această aventură care ne definește și ne transformă.",
+        "color": "purple",
         "chiefEditors": [
-            "Robert Lupaș",
-            "Hâlma Matei"
+            "Antonia-Medeea Șipoș, XII A",
+            "Tania-Ștefana Pop, XI A"
         ],
         "team": [
             {
@@ -158,6 +160,403 @@
                     "Prof. Liliana Oltean",
                     "Prof. Loredana Elena Groza",
                     "Prof. Georgeta Vlaicu"
+                ]
+            }
+        ]
+    },
+    {
+        "year": 2024,
+        "edition": "25-26",
+        "title": "Pasiune și simțire",
+        "description": "Cum ar fi lumea fără existența pasiunii? Este prea puțin spus că ar fi tristă, dar poate prea mult să spunem că ar fi lipsită de sens. Indiferent ce înțelegem prin “pasiune”, aceasta are o mare însemnătate în viața fiecăruia. Pasiunea oferă posibilitatea de a evada din monotonia vieții de zi cu zi și apropie oamenii care o împărtășesc. Aceasta ne poate inspira și ghida prin viitorul necunoscut. “Automatic Condei”, revista Liceului de Informatică “Tiberiu Popoviciu”, a luat naștere acum 47 de ani. Aceasta a fost creată din pasiune, iar prima publicație a apărut în 1977, mai apoi fiind redactată în fiecare an până în prezent, de către elevii și profesorii liceului nostru. Fiecare persoană implicată în crearea revistei își pune amprenta pe rezultatul final al acesteia. Pasiunea poate însemna ceva inefabil pentru fiecare, dar rămâne relevantă indiferent de timp. Cu toții avem cel puțin o pasiune care reprezintă un element al împlinirii noastre emoționale. Ce înseamnă pasiunea pentru tine?",
+        "color": "green",
+        "chiefEditors": [
+            "Iulia Folea, XI B",
+            "Antonia-Medeea Șipoș, XI A"
+        ],
+        "team": [
+            {
+                "department": "Coordonatori",
+                "members": [
+                    "Prof. Diana-Cosmina Popa"
+                ]
+            },
+            {
+                "department": "Redactori-șefi",
+                "members": [
+                    "Iulia Folea, XI B",
+                    "Antonia-Medeea Șipoș, XI A"
+                ]
+            },
+            {
+                "department": "Redactori-șefi adjuncți",
+                "members": [
+                    "Răzvan Mureșan, XI A",
+                    "Andrei Covaciu, XI A"
+                ]
+            },
+            {
+                "department": "Redactori",
+                "members": [
+                    "Alessia Giosu, XI A",
+                    "Ana-Maria Galoș, IX A",
+                    "Andrei Mihalache, IX A",
+                    "Antonia Coman, XI A",
+                    "Darius Mureșan, XI A",
+                    "Dragoș Gligor, XI B",
+                    "Maria-Ioana Arion, XI C",
+                    "Matei-Alexandru Hâlma, IX A",
+                    "Medeea Pașca, XII B",
+                    "Natalia Domșa, IX A",
+                    "Carla Godja, IX A"
+                ]
+            },
+            {
+                "department": "Tehnoredactare",
+                "members": [
+                    "Andrei Covaciu, XI A",
+                    "Antonia-Medeea Șipoș, XI A",
+                    "Răzvan Mureșan, XI A",
+                    "Robert-Șerban Lupaș, IX A",
+                    "Tania-Ștefana Pop, X A"
+                ]
+            },
+            {
+                "department": "Grafică și fotografie",
+                "members": [
+                    "Alex Botiș, IX A",
+                    "Eliza Neacșu, XII A",
+                    "Iulia Folea, XI B",
+                    "Mădălina Burlea, IX A",
+                    "Mihai Silion, IX B",
+                    "Oana-Diana Covrig, IX A",
+                    "Paula Pop, IX A"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Dir. prof. Silviu-Cristian Rad",
+                    "Dir. adj. prof. Floarea Rusa",
+                    "Dir. adj. prof. Ileana Rus",
+                    "Inspector școlar: prof. Amalia Gurzău"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Prof. Emilia-Alina Pop",
+                    "Prof. Alexandra Botezan",
+                    "Prof. Dana Filip",
+                    "Prof. Andra Gălan",
+                    "Prof. Monica Chifor",
+                    "Prof. Liliana Oltean",
+                    "Prof. Georgeta Moldovan",
+                    "Prof. Daniela Chirița",
+                    "Prof. Noemi Nemethi",
+                    "Prof. Eugenia Paraschiv",
+                    "Prof. Cătălina Țogorean"
+                ]
+            }
+        ]
+    },
+    {
+        "year": 2024,
+        "edition": "24",
+        "title": "Iubirea: între artă și rațiune",
+        "description": "Ce este iubirea? Care este scopul ei pentru natura morală a omului? Cum se face că acest sentiment ce ne învăluie activitatea zilnică este pentru mulți atât de necunoscut și complex? De ce este adesea neglijată sau tratată cu superficialitate? Atâtea întrebări ce formează un paradox de secole întregi, însă a căror răspuns este chiar în fața noastră. Un celebru filozof matematician, Blaise Pascal, ne mărturisește: “Inima are rațiuni pe care rațiunea nu le poate cunoaște”. Astfel, el atestă faptul că inima ne influențează într-un mod total aparte feluritele situații și decizii din viața de zi cu zi: starea noastră, o pasiune, sentimentele în raport cu persoanele din jurul nostru sau chiar stima de sine.",
+        "color": "yellow",
+        "chiefEditors": [
+            "Paul-Andrei Pogăcean"
+        ],
+        "team": [
+            {
+                "department": "Coordonatori",
+                "members": [
+                    "prof. Diana-Cosmina Popa"
+                ]
+            },
+            {
+                "department": "Redactor-șef",
+                "members": [
+                    "Paul-Andrei Pogăcean"
+                ]
+            },
+            {
+                "department": "Redactori-șefi adjuncți",
+                "members": [
+                    "Răzvan Mureșan",
+                    "Andrei Covaciu",
+                    "Iulia Folea",
+                    "Antonia-Medeea Șipoș"
+                ]
+            },
+            {
+                "department": "Redactori",
+                "members": [
+                    "Maria-Ioana Arion",
+                    "Alexandra Beldiman",
+                    "Antonia Coman",
+                    "Andrei Coța",
+                    "Alessia Giosu",
+                    "Dragoș Gligor",
+                    "Mihai Kun",
+                    "Medeea Pașca"
+                ]
+            },
+            {
+                "department": "Tehnoredactare",
+                "members": [
+                    "Răzvan Mureșan",
+                    "Andrei Covaciu",
+                    "Antonia-Medeea Șipoș"
+                ]
+            },
+            {
+                "department": "Grafică",
+                "members": [
+                    "Andrada Florea",
+                    "Eliza Neacșu",
+                    "Iulia Pop",
+                    "Iulia Folea"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Dir. prof. Silviu-Cristian Rad",
+                    "Dir. adj. prof. Ileana Rus",
+                    "Dir. adj. prof. Floarea Rusa",
+                    "Inspector școlar: prof. Amalia Gurzău"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Prof. Alexandra Botezan",
+                    "Prof. Alina Pop",
+                    "Prof. Noemi Nemethi",
+                    "Prof. Monica Chifor",
+                    "Prof. Liliana Oltean",
+                    "Prof. Flavia Zeriu",
+                    "Prof. Georgeta Vlaicu"
+                ]
+            }
+        ]
+    },
+    {
+        "year": 2022,
+        "edition": "22-23",
+        "title": "Supereroii prezentului",
+        "description": "Când eram mic, eram convins că supereroii erau persoane cu puteri supranaturale, care luptau cu antagoniști puternici și salvau oamenii inocenți și neajutorați. Visam să devin la rândul meu un erou. Speram că, într-o zi, am să mă trezesc și am să pot zbura sau că am să reușesc să mut lucruri cu puterea minții. Această perioadă s-a încheiat dureros prin realizarea simplului adevăr: nu existau acești supereroi. Pentru câțiva ani, am acceptat această idee, fără să caut o alternativă; însă, acum, am descoperit adevărații eroi.",
+        "color": "amber",
+        "chiefEditors": [
+            "Paul-Andrei Pogăcean"
+        ],
+        "team": [
+            {
+                "department": "Coordonatori",
+                "members": [
+                    "prof. Diana-Cosmina Popa"
+                ]
+            },
+            {
+                "department": "Redactor-șef",
+                "members": [
+                    "Paul-Andrei Pogăcean"
+                ]
+            },
+            {
+                "department": "Redactori-șefi adjuncți",
+                "members": [
+                    "Răzvan Mureșan",
+                    "Andrei Covaciu",
+                    "Iulia Folea",
+                    "Antonia-Medeea Șipoș"
+                ]
+            },
+            {
+                "department": "Redactori",
+                "members": [
+                    "Maria-Ioana Arion",
+                    "Alexandra Beldiman",
+                    "Antonia Coman",
+                    "Andrei Coța",
+                    "Alessia Giosu",
+                    "Dragoș Gligor",
+                    "Mihai Kun",
+                    "Medeea Pașca"
+                ]
+            },
+            {
+                "department": "Tehnoredactare",
+                "members": [
+                    "Răzvan Mureșan",
+                    "Andrei Covaciu",
+                    "Antonia-Medeea Șipoș"
+                ]
+            },
+            {
+                "department": "Grafică",
+                "members": [
+                    "Andrada Florea",
+                    "Eliza Neacșu",
+                    "Iulia Pop",
+                    "Iulia Folea"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Dir. prof. Silviu-Cristian Rad",
+                    "Dir. adj. prof. Ileana Rus",
+                    "Dir. adj. prof. Floarea Rusa",
+                    "Inspector școlar: prof. Amalia Gurzău"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Prof. Alexandra Botezan",
+                    "Prof. Alina Pop",
+                    "Prof. Noemi Nemethi",
+                    "Prof. Monica Chifor",
+                    "Prof. Liliana Oltean",
+                    "Prof. Flavia Zeriu",
+                    "Prof. Georgeta Vlaicu"
+                ]
+            }
+        ]
+    },
+    {
+        "year": 2021,
+        "edition": "20-21",
+        "title": "Din trecut spre viitor",
+        "description": "Viața unui liceu este cuprinsă în paginile revistei școlii, un element de identitate, o imagine de o clipă, surprinsă în articolele în care se regăsesc creațiile elevilor pline de sinceritate, concepții și opinii. Numărul aniversar al liceului nostru, iată, vine să ne readucă nostalgia vremurilor trecute și să ne trezeas că gânduri și amintiri plăcute despre profesori și elevi, despre viața interesantă și prolifică în diferite momente ale existenței școlii.",
+        "color": "indigo",
+        "chiefEditors": [
+            "Dana-Bendis-Hera Rus, XII A"
+        ],
+        "team": [
+            {
+                "department": "Coordonator",
+                "members": [
+                    "prof. Ioana Todea",
+                    "dir. adj. prof. Floarea Rusa"
+                ]
+            },
+            {
+                "department": "Redactor-șef",
+                "members": [
+                    "Dana-Bendis-Hera Rus, XII A"
+                ]
+            },
+            {
+                "department": "Echipa de redacție",
+                "members": [
+                    "Paul Pogăcean, IX A",
+                    "Karina Husariu, IX B",
+                    "Medeea Pașca, IX B",
+                    "Mihnea Iclozan, IX C",
+                    "Almudena-Andra Pașca, X A",
+                    "Denisa Sabău, XI B"
+                ]
+            },
+            {
+                "department": "Echipa de grafică",
+                "members": [
+                    "Carina Negru, IX B",
+                    "Anamaria Criste, IX A",
+                    "Eliza Neacșu, IX A",
+                    "Alexandru-Ioan Mezo, XII B"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Director prof. Lia Macra",
+                    "Director adjunct prof. Ancuța Perde",
+                    "Inspector școlar prof. Amalia Gurzău"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "prof. Felicia Vălean",
+                    "prof. Diana Popa",
+                    "prof. Ștefan Melancu",
+                    "prof. Alexandra Botezan",
+                    "prof. Alina Pop",
+                    "prof. Cătălina Covaciu",
+                    "prof. Cristina Marian"
+                ]
+            }
+        ]
+    },
+    {
+        "year": 2019,
+        "edition": "17-18",
+        "title": "Ieri, azi, mâine...",
+        "description": "Anul acesta se împlinesc 105 ani de la începerea Primului Război Mondial; 80 de ani de la începerea celui de-Al Doilea Război Mondial; 72 de ani de la începerea Războiului Rece și 28 de ani de la încheierea lui; 18 ani de la începerea Războiului Împotriva Terorismului (încă în desfășurare). Cel mai proaspăt eveniment istoric notabil din istoria noastră a avut loc anul trecut: împlinirea a o sută de ani de la Marea Unire (Centenarul).",
+        "color": "pink",
+        "chiefEditors": [
+            "Tudor Pop (XII C)"
+        ],
+        "team": [
+            {
+                "department": "Coordonator",
+                "members": [
+                    "Ștefan Melancu"
+                ]
+            },
+            {
+                "department": "Redactor-șef",
+                "members": [
+                    "Tudor Pop (XII C)"
+                ]
+            },
+            {
+                "department": "Redactor pagini literare",
+                "members": [
+                    "Tudor Pop (XII C)"
+                ]
+            },
+            {
+                "department": "Echipa de redacție",
+                "members": [
+                    "Dana Rus (X A)",
+                    "Denisa Sabău (IX B)",
+                    "Rebeca David (XI B)",
+                    "Krisztina Horvath (X B)",
+                    "Adriana Covaci (X B)",
+                    "Oana Topan (X B)",
+                    "Cristina Miron (IX C)",
+                    "Teodora Nemeș (IX A)"
+                ]
+            },
+            {
+                "department": "Grafică",
+                "members": [
+                    "Tudor Pop (XII C)"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Director: Prof. Felicia-Ana Vălean",
+                    "Director adjunct: Prof. Ancuța-Georgeta Perde",
+                    "Prof. Floarea Rusa"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Diana Popa",
+                    "Ioana Todea",
+                    "Georgeta Moldovan",
+                    "Marius Comșa",
+                    "Alexandra Botezan",
+                    "Ileana Rus"
                 ]
             }
         ]
