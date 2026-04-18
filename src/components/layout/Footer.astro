@@ -6,12 +6,22 @@ import { site } from "@/config";
     <div
         class="py-4 px-6 sm:px-12 md:px-24 flex flex-col gap-4 text-sm text-center text-gray-400"
     >
+        <div class="italic flex flex-col gap-1">
+            <span class="text-xl md:text-3xl font-bold">
+                Revista Automatic Condei
+            </span>
+            <span class="text-lg">
+                Revista Liceului de Informatică "Tiberiu Popoviciu" Cluj-Napoca
+            </span>
+        </div>
         <span>
             &copy; 2019-{new Date().getFullYear()} Automatic Condei, Liceul de Informatică
-            "Tiberiu Popoviciu". Toate drepturile rezervate. <br />
-            Creat de elevii liceului. Redactori-Șefi ({site.currentYear}): {
-                site.currentChiefEditors?.join(", ")
-            }.
+            "Tiberiu Popoviciu". Toate drepturile rezervate.
+        </span>
+
+        <span>
+            Creată de elevii liceului. Redactori-Șefi ({site.currentYear}):
+            {site.currentChiefEditors?.join(", ")}.
         </span>
         <span>
             Website realizat de
