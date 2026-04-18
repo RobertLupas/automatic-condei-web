@@ -8,3 +8,31 @@ export default function trimToLimit(str: string, maxLength: number = 400): strin
 
     return trimmed.slice(0, lastSpace) + "...";
 }
+
+const coverImages = import.meta.glob<{ default: ImageMetadata }>(
+    "@/assets/covers/*.webp",
+    { eager: true },
+);
+
+const coverImageMap = Object.fromEntries(
+    Object.entries(coverImages).map(([path, module]) => {
+        const fileName = path
+            .split("/")
+            .pop()
+            ?.replace(/\.webp$/, "");
+
+        if (!fileName) throw new Error(`Invalid cover image path: ${path}`);
+
+        return [fileName, module.default];
+    }),
+) as Record<string, ImageMetadata>;
+
+export const getCoverImage = (edition: string | number) => {
+    const coverImage = coverImageMap[String(edition)];
+
+    if (!coverImage) {
+        throw new Error(`Missing cover image for edition ${edition}`);
+    }
+
+    return coverImage;
+};

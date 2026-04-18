@@ -4,18 +4,7 @@ import Layout from "@layouts/Layout.astro";
 import Image from "astro/components/Image.astro";
 import editions from "@/assets/data/editions.json";
 import trimToLimit from "@/lib";
-
-const coverImages = import.meta.glob<{ default: ImageMetadata }>(
-    "@/assets/covers/*.webp",
-    { eager: true },
-);
-
-const coverImage =
-    coverImages[`/src/assets/covers/${site.currentYear}.webp`]?.default;
-
-if (!coverImage) {
-    throw new Error(`Missing cover image for year ${site.currentYear}`);
-}
+import { getCoverImage } from "@/lib";
 ---
 
 <Layout title="Acasă">
@@ -65,7 +54,7 @@ if (!coverImage) {
         </div>
         <div>
             <Image
-                src={coverImage}
+                src={getCoverImage(site.currentEdition)}
                 alt={`Coperta ediției ${site.currentYear}`}
                 width={400}
                 height={500}
@@ -111,7 +100,7 @@ if (!coverImage) {
                             </div>
 
                             <Image
-                                src={coverImage}
+                                src={getCoverImage(edition.edition)}
                                 alt={`Coperta ediției ${edition.year}`}
                                 width={400}
                                 height={500}
