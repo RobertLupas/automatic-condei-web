@@ -1,0 +1,61 @@
+---
+import { site } from "@/config";
+import Layout from "@layouts/Layout.astro";
+import editions from "@/assets/data/editions.json";
+---
+
+<Layout title="Echipa">
+    <div class="h-fit px-8 lg:px-16 py-6">
+        <h1 class="text-4xl lg:text-6xl font-black mt-6 my-6">Echipa</h1>
+
+        <section
+            class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 my-6"
+        >
+            {
+                site.currentTeam.map((department) => (
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">
+                            {department.department}
+                        </h3>
+
+                        {department.members.map((member) => (
+                            <p class="text-lg mb-2">{member}</p>
+                        ))}
+                    </div>
+                ))
+            }
+        </section>
+
+        <div class="space-y-6 mb-6">
+            <div class="w-full h-px bg-linear-to-b via-amber-300/30"></div>
+            {
+                editions
+                    .filter(
+                        (e) =>
+                            e.year !== Math.max(...editions.map((e) => e.year)),
+                    )
+                    .map((edition) => (
+                        <section class="space-y-6">
+                            <h2 class="text-3xl lg:text-5xl font-bold">
+                                {edition.year}
+                            </h2>
+
+                            <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                                {edition.team.map((department) => (
+                                    <div>
+                                        <h3 class="text-2xl font-bold mb-4">
+                                            {department.department}
+                                        </h3>
+
+                                        {department.members.map((member) => (
+                                            <p class="text-lg mb-2">{member}</p>
+                                        ))}
+                                    </div>
+                                ))}
+                            </div>
+                        </section>
+                    ))
+            }
+        </div>
+    </div>
+</Layout>

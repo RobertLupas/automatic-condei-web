@@ -3,12 +3,163 @@
         "year": 2026,
         "edition": "29-30",
         "title": "Diversitate culturală",
-        "description": "În această ediție, explorăm bogăția diversității culturale care ne înconjoară. De la tradiții și obiceiuri unice până la perspective variate asupra lumii, această temă ne invită să celebrăm și să înțelegem mai bine diferențele care ne fac unici. Descoperiți povești fascinante, interviuri captivante și articole care evidențiază frumusețea diversității culturale în toate formele sale."
+        "description": "În această ediție, explorăm bogăția diversității culturale care ne înconjoară. De la tradiții și obiceiuri unice până la perspective variate asupra lumii, această temă ne invită să celebrăm și să înțelegem mai bine diferențele care ne fac unici. Descoperiți povești fascinante, interviuri captivante și articole care evidențiază frumusețea diversității culturale în toate formele sale.",
+        "chiefEditors": [
+            "Robert Lupaș",
+            "Hâlma Matei"
+        ],
+        "team": [
+            {
+                "department": "Coordonatori",
+                "members": [
+                    "Prof. Diana-Cosmina Popa",
+                    "Prof. Monica Chifor"
+                ]
+            },
+            {
+                "department": "Redactor-șefi",
+                "members": [
+                    "Robert-Șerban Lupaș, XI A",
+                    "Matei-Alexandru Hâlma, XI A"
+                ]
+            },
+            {
+                "department": "Tehnoredactare",
+                "members": [
+                    "Galoș Ana-Maria, XI A",
+                    "Covrig Oana-Diana, XI A",
+                    "Toma Andrei, IX A",
+                    "Seleusan Ilinca, X A",
+                    "Corăbian Ada, X C",
+                    "Sântămărian Emma-Natalia, X C",
+                    "Vitan Agata, XII C",
+                    "Tudor Adelina, X C",
+                    "Felix Bukkos, X C"
+                ]
+            },
+            {
+                "department": "Grafică și fotografie",
+                "members": [
+                    "Silion Mihai, XI B",
+                    "Vereș Gabriel, IX A",
+                    "Felecan Alexandra, X A",
+                    "Burlea Madalina, XI A",
+                    "Stefan Manoli, XI A",
+                    "Chirila Xenia, XI B",
+                    "Moldovan Dariana Maria, X C"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Dir. Prof . Floarea Rusa",
+                    "Dir adj. Emilia-Alina Pop",
+                    "Dir. adj. Ileana Rus"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Noemi Nemethi",
+                    "Anca Badea",
+                    "Eugenia Paraschiv",
+                    "Georgeta Vlaicu",
+                    "Lăcrămioara Maghiar",
+                    "Rareș Barb",
+                    "Psih: Denisa Munteanu",
+                    "Liliana Oltean"
+                ]
+            }
+        ]
     },
     {
         "year": 2025,
         "edition": "27-28",
         "title": "O călătorie spre noi înșine",
-        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet."
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque facere omnis ad iusto. Lorem ipsum dolor sit amet.",
+        "chiefEditors": [
+            "Robert Lupaș",
+            "Hâlma Matei"
+        ],
+        "team": [
+            {
+                "department": "Coordonatori",
+                "members": [
+                    "Prof. Diana-Cosmina Popa",
+                    "Prof. Monica Chifor"
+                ]
+            },
+            {
+                "department": "Redactor-șefi",
+                "members": [
+                    "Antonia-Medeea Șipoș, XII A",
+                    "Tania-Ștefana Pop, XI A"
+                ]
+            },
+            {
+                "department": "Redactori",
+                "members": [
+                    "Emma Adam, XI A",
+                    "Maria-Ioana Arion, XII C",
+                    "Antonia Coman, XII A",
+                    "Ada Corăbian, IX C",
+                    "Oana-Diana Covrig, X A",
+                    "Ana-Maria Galoș, X A",
+                    "Miruna Salomie, IX A",
+                    "Natalia Sântămărian, IX C",
+                    "Ilinca Seleușan, IX A",
+                    "Alexandra Suhalitco, XI A",
+                    "Agata Vitan, XI C"
+                ]
+            },
+            {
+                "department": "Tehnoredactare",
+                "members": [
+                    "Felix Bukkos, IX C",
+                    "Robert Lupaș, X A",
+                    "Tania-Ștefana Pop, XI A",
+                    "Antonia-Medeea Șipoș, XII A",
+                    "Adelina Tudor, IX C",
+                    "Matei Hâlma, X A",
+                    "Roxana Iepan, XI A",
+                    "Carina Mărginean, XI A"
+                ]
+            },
+            {
+                "department": "Grafică și fotografie",
+                "members": [
+                    "Alex Botiș, X A",
+                    "Mădălina Burlea, X A",
+                    "Alexandra Felecan, IX A",
+                    "Iulia Folea, XII B",
+                    "Ștefan Manoli, X A",
+                    "Dariana Moldovan, IX C",
+                    "Yasmina Shalah, XI A",
+                    "Mihai Silion, X B"
+                ]
+            },
+            {
+                "department": "Colaboratori",
+                "members": [
+                    "Dir. prof. Silviu-Cristian Rad",
+                    "Dir. adj. prof. Floarea Rusa",
+                    "Dir. adj. prof. Ileana Rus",
+                    "Inspector școlar prof. Amalia Gurzău"
+                ]
+            },
+            {
+                "department": "Profesori",
+                "members": [
+                    "Prof. Corina Păcurar",
+                    "Prof. Eugenia Paraschiv",
+                    "Prof. Noemi Nemethi",
+                    "Prof. Dana Filip",
+                    "Prof. Emilia-Alina Pop",
+                    "Prof. Liliana Oltean",
+                    "Prof. Loredana Elena Groza",
+                    "Prof. Georgeta Vlaicu"
+                ]
+            }
+        ]
     }
 ]

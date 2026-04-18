@@ -9,6 +9,8 @@ export const site = {
     currentYear: currentEdition.year,
     currentTitle: currentEdition.title,
     currentDescription: currentEdition.description,
+    currentChiefEditors: currentEdition.chiefEditors,
+    currentTeam: currentEdition.team,
     url: "https://revista.tpopoviciu.ro",
     language: "ro-RO",
 } as const;
