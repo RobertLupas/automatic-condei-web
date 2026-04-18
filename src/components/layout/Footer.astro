@@ -1,1 +1,27 @@
-<footer></footer>
+---
+import { site } from "@/config";
+---
+
+<footer class="border-t border-amber-300/50">
+    <div
+        class="py-4 px-6 sm:px-12 md:px-24 flex flex-col gap-4 text-sm text-center text-gray-400"
+    >
+        <span>
+            &copy; 2019-{new Date().getFullYear()} Automatic Condei, Liceul de Informatică
+            "Tiberiu Popoviciu". Toate drepturile rezervate. <br />
+            Creat de elevii liceului. Redactori-Șefi ({site.currentYear}): {
+                site.currentChiefEditors?.join(", ")
+            }.
+        </span>
+        <span>
+            Website realizat de
+            <a
+                href="https://robertlupas.com"
+                target="_blank"
+                class="text-amber-300 hover:underline"
+            >
+                Robert Lupaș
+            </a>
+        </span>
+    </div>
+</footer>
