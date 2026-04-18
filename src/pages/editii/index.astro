@@ -1,0 +1,66 @@
+---
+import { site } from "@/config";
+import Layout from "@layouts/Layout.astro";
+import Image from "astro/components/Image.astro";
+import editions from "@/assets/data/editions.json";
+
+const coverImages = import.meta.glob<{ default: ImageMetadata }>(
+    "@/assets/covers/*.webp",
+    { eager: true },
+);
+
+const coverImage =
+    coverImages[`/src/assets/covers/${site.currentYear}.webp`]?.default;
+
+if (!coverImage) {
+    throw new Error(`Missing cover image for year ${site.currentYear}`);
+}
+---
+
+<Layout title="Ediții">
+    <div class="h-fit px-8 lg:px-16 py-6">
+        <h1 class="text-4xl lg:text-6xl font-black mt-6 my-6">Ediții</h1>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+            {
+                editions
+                    .sort((a, b) => b.year - a.year)
+                    .map((edition) => (
+                        <a
+                            href={`/editii/${edition.year}`}
+                            class="h-full block border border-violet-200/40 bg-violet-200/5 hover:bg-violet-200/20 transition-all duration-300 group relative overflow-hidden"
+                        >
+                            <span class="text-7xl font-black opacity-10 absolute -top-4.5 -right-2 pointer-events-none">
+                                {edition.edition}
+                            </span>
+
+                            <div class="p-4">
+                                <div class="flex flex-col gap-4 group-hover:opacity-15 transition-opacity duration-300">
+                                    <span class="text-lg font-bold text-violet-100">
+                                        {edition.year}
+                                    </span>
+                                    <h2 class="text-2xl">{edition.title}</h2>
+                                    <p>{edition.description}</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4">
+                                <div class="w-full h-px bg-linear-to-b via-amber-300/30" />
+                            </div>
+
+                            <div class="p-4">
+                                <Image
+                                    src={coverImage}
+                                    alt={`Coperta ediției ${edition.year}`}
+                                    width={400}
+                                    height={500}
+                                    fit="contain"
+                                    class="w-full"
+                                />
+                            </div>
+                        </a>
+                    ))
+            }
+        </div>
+    </div>
+</Layout>
