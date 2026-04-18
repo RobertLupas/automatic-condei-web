@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+@source inline("{bg,text,border}-{amber,yellow,green,blue,indigo,purple,pink}-{{100..900..100}}");
+@source inline("{bg,text,border}-{amber,yellow,green,blue,indigo,purple,pink}-{{100..900..100}}/{0..100..5}");
+
 @theme {
     --font-inter: var(--font-inter-runtime);
     --font-times: 'Times New Roman', Times, serif;
