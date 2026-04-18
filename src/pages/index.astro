@@ -1,5 +1,75 @@
 ---
+import { site } from "@/config";
 import Layout from "@layouts/Layout.astro";
+import Image from "astro/components/Image.astro";
+
+const coverImages = import.meta.glob<{ default: ImageMetadata }>(
+    "@/assets/covers/*.webp",
+    { eager: true },
+);
+
+const coverImage =
+    coverImages[`/src/assets/covers/${site.currentYear}.webp`]?.default;
+
+if (!coverImage) {
+    throw new Error(`Missing cover image for year ${site.currentYear}`);
+}
 ---
 
-<Layout title="Acasă" />
+<Layout title="Acasă">
+    <div
+        class="bg-linear-to-b to-[#16152E] h-fit grid lg:grid-cols-[1fr_auto_1fr] gap-8 lg:gap-16 px-8 lg:px-16 py-6 lg:py-24 place-items-center font-times"
+    >
+        <div class="flex flex-col gap-4">
+            <div
+                class="md:w-2/3 lg:w-1/2 grid grid-cols-[1fr_max-content] grid-rows-[auto_auto] items-center gap-x-2"
+            >
+                <span
+                    class="text-6xl lg:text-7xl font-black opacity-60 col-span-2"
+                >
+                    {site.currentEdition}
+                </span>
+                <div class="w-full h-px bg-amber-300/30 rounded-full"></div>
+                <span>
+                    EDIȚIA CURENTĂ ({site.currentYear})
+                </span>
+            </div>
+            <h1 class="text-4xl lg:text-6xl font-times">
+                {site.currentTitle}
+            </h1>
+            <p class="lg:text-lg">
+                {site.currentDescription}
+            </p>
+
+            <div class="w-fit grid grid-cols-2 gap-4">
+                <a
+                    href={"/editii/" + site.currentYear}
+                    class="w-full text-center bg-amber-200 text-[#0A0A14] px-8 py-4 hover:bg-amber-300 transition-colors duration-300"
+                >
+                    Citește
+                </a>
+
+                <a
+                    href={"/editii/" + site.currentYear}
+                    class="hidden md:block w-full text-center border border-amber-200/40 text-amber-200 px-8 py-4 hover:bg-amber-300 hover:text-[#0A0A14] transition-colors duration-300"
+                >
+                    Descarcă PDF
+                </a>
+            </div>
+        </div>
+        <div
+            class="w-full h-px lg:w-px lg:h-full bg-linear-to-b via-amber-300/30"
+        >
+        </div>
+        <div>
+            <Image
+                src={coverImage}
+                alt={`Coperta ediției ${site.currentYear}`}
+                width={400}
+                height={500}
+                fit="contain"
+                class="border-l-4 border border-amber-200/40"
+            />
+        </div>
+    </div>
+</Layout>
