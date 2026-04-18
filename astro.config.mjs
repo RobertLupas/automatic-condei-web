@@ -3,12 +3,15 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 import tailwindcss from '@tailwindcss/vite';
 
+import cloudflare from '@astrojs/cloudflare';
+
 // https://astro.build/config
 export default defineConfig({
   prefetch: {
     prefetchAll: true,
     defaultStrategy: "load"
   },
+
   fonts: [
     {
       name: 'Inter',
@@ -40,7 +43,10 @@ export default defineConfig({
       },
     },
   ],
+
   vite: {
     plugins: [tailwindcss()]
-  }
+  },
+
+  adapter: cloudflare()
 });
