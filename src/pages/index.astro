@@ -83,7 +83,7 @@ import { getCoverImage } from "@/lib";
                         <a
                             href={`/editii/Automatic Condei ${edition.edition}.pdf`}
                             target="_blank"
-                            class="h-full block border border-violet-200/40 bg-violet-200/5 hover:bg-violet-200/20 transition-all duration-300 group relative overflow-hidden"
+                            class={`h-full block border border-${edition.color}-200/40 bg-${edition.color}-200/5 hover:bg-${edition.color}-200/20 transition-all duration-300 group relative overflow-hidden`}
                         >
                             <span class="text-7xl font-black opacity-10 absolute -top-4.5 -right-2 pointer-events-none">
                                 {edition.edition}
@@ -91,7 +91,7 @@ import { getCoverImage } from "@/lib";
 
                             <div class="p-4">
                                 <div class="flex flex-col gap-4 group-hover:opacity-15 transition-opacity duration-300">
-                                    <span class="text-lg font-bold text-violet-100">
+                                    <span class={`text-lg font-bold text-${edition.color}-100`}>
                                         {edition.year}
                                     </span>
                                     <h2 class="text-2xl">{edition.title}</h2>
@@ -104,7 +104,7 @@ import { getCoverImage } from "@/lib";
                                 alt={`Coperta ediției ${edition.year}`}
                                 width={400}
                                 height={500}
-                                class="w-full absolute top-0 z-10 translate-y-1/2 group-hover:translate-y-0 opacity-5 group-hover:opacity-100 transition-all duration-300"
+                                class="w-full absolute top-0 z-10 translate-y-1/2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300"
                             />
                         </a>
                     ))
