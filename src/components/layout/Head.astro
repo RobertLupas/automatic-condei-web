@@ -1,6 +1,5 @@
 ---
 import { site } from "@/config";
-import { Font } from "astro:assets";
 const { title, description, canonicalUrl, image } = Astro.props;
 ---
 
@@ -11,13 +10,6 @@ const { title, description, canonicalUrl, image } = Astro.props;
 
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
-
-<Font cssVariable="--font-inter-runtime" preload />
-<style is:global>
-  body {
-    font-family: var(--font-inter-runtime);
-  }
-</style>
 
 <!-- Primary Meta Tags -->
 <title>{title}</title>
