@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@source inline("to-{amber,yellow,green,blue,indigo,purple,pink}-{900}");
+@source inline("to-{amber,yellow,green,blue,indigo,purple,pink}-900/20");
 @source inline("text-{amber,yellow,green,blue,indigo,purple,pink}-{100,900}");
 @source inline("border-{amber,yellow,green,blue,indigo,purple,pink}-200/40");
 @source inline("bg-{amber,yellow,green,blue,indigo,purple,pink}-200/5");
