@@ -75,6 +75,7 @@ import { getCoverImage, a4 } from "@/lib";
             {
                 editions
                     .sort((a, b) => b.year - a.year)
+                    .slice(1)
                     .map((edition) => (
                         <a
                             href={`/editii/Automatic Condei ${edition.edition}.pdf`}
