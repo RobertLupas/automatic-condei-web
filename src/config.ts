@@ -6,6 +6,7 @@ const currentEdition = editions.sort((a, b) => b.year - a.year)[0];
 export const site = {
     name: "Automatic Condei",
     description: 'Revista Liceului de Informatică "Tiberiu Popoviciu" Cluj-Napoca',
+    currentMetadata: currentEdition,
     currentEdition: currentEdition.edition,
     currentYear: currentEdition.year,
     currentTitle: currentEdition.title,
