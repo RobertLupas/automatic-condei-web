@@ -4,7 +4,7 @@ import Layout from "@layouts/Layout.astro";
 import Image from "astro/components/Image.astro";
 import editions from "@/assets/data/editions.json";
 import trimToLimit from "@/lib";
-import { getCoverImage } from "@/lib";
+import { getCoverImage, a4 } from "@/lib";
 ---
 
 <Layout title="Acasă">
@@ -34,7 +34,9 @@ import { getCoverImage } from "@/lib";
 
             <div class="w-fit grid grid-cols-2 gap-4">
                 <a
-                    href={"/editii/Automatic Condei " + site.currentEdition + ".pdf"}
+                    href={"/editii/Automatic Condei " +
+                        site.currentEdition +
+                        ".pdf"}
                     target="_blank"
                     class="w-full text-center bg-amber-200 text-[#0A0A14] px-10 py-4 hover:bg-amber-300 transition-colors duration-300"
                 >
@@ -50,10 +52,10 @@ import { getCoverImage } from "@/lib";
             <Image
                 src={getCoverImage(site.currentEdition)}
                 alt={`Coperta ediției ${site.currentYear}`}
-                width={400}
-                height={500}
-                fit="contain"
-                class="border-l-4 border border-amber-200/40"
+                width={a4.width}
+                height={a4.height}
+                fit="fill"
+                class="h-[50vh] w-auto border-l-4 border border-amber-200/40"
             />
         </div>
     </div>
@@ -85,7 +87,9 @@ import { getCoverImage } from "@/lib";
 
                             <div class="p-4">
                                 <div class="flex flex-col gap-4 group-hover:opacity-15 transition-opacity duration-300">
-                                    <span class={`text-lg font-bold text-${edition.color}-100`}>
+                                    <span
+                                        class={`text-lg font-bold text-${edition.color}-100`}
+                                    >
                                         {edition.year}
                                     </span>
                                     <h2 class="text-2xl">{edition.title}</h2>
@@ -96,8 +100,9 @@ import { getCoverImage } from "@/lib";
                             <Image
                                 src={getCoverImage(edition.edition)}
                                 alt={`Coperta ediției ${edition.year}`}
-                                width={400}
-                                height={500}
+                                width={a4.width}
+                                height={a4.height}
+                                fit="fill"
                                 class="w-full absolute top-0 z-10 translate-y-1/2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300"
                             />
                         </a>

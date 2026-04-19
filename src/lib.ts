@@ -36,3 +36,5 @@ export const getCoverImage = (edition: string | number) => {
 
     return coverImage;
 };
+
+export const a4 = { width: 595, height: 842 };
