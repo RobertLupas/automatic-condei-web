@@ -1,7 +1,10 @@
 @import "tailwindcss";
 
-@source inline("{bg,text,border,from,via,to}-{amber,yellow,green,blue,indigo,purple,pink}-{{100..900..100}}");
-@source inline("{bg,text,border,from,via,to}-{amber,yellow,green,blue,indigo,purple,pink}-{{100..900..100}}/{0..100..5}");
+@source inline("to-{amber,yellow,green,blue,indigo,purple,pink}-{900}");
+@source inline("text-{amber,yellow,green,blue,indigo,purple,pink}-{100,900}");
+@source inline("border-{amber,yellow,green,blue,indigo,purple,pink}-200/40");
+@source inline("bg-{amber,yellow,green,blue,indigo,purple,pink}-200/5");
+@source inline("hover:bg-{amber,yellow,green,blue,indigo,purple,pink}-900/20");
 
 @theme {
     --font-times: 'Times New Roman', Times, serif;
