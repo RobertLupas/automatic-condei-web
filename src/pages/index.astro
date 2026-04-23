@@ -82,7 +82,10 @@ import { getCoverImage, a4 } from "@/lib";
                             target="_blank"
                             class={`h-full block border border-${edition.color}-200/40 bg-${edition.color}-200/5 transition-all duration-300 group relative overflow-hidden`}
                         >
-                            <span class="text-7xl font-black opacity-10 absolute -top-4.5 -right-2 pointer-events-none">
+                            <span
+                                aria-hidden="true"
+                                class="text-7xl font-black opacity-10 absolute -top-4.5 -right-2 pointer-events-none"
+                            >
                                 {edition.edition}
                             </span>
 
