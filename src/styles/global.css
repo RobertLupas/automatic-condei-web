@@ -6,14 +6,10 @@
 @source inline("bg-{amber,yellow,green,blue,indigo,purple,pink}-200/5");
 @source inline("hover:bg-{amber,yellow,green,blue,indigo,purple,pink}-900/20");
 
-@theme {
-    --font-times: 'Times New Roman', Times, serif;
-}
-
 :root {
-    color-scheme: light dark;
+  color-scheme: light dark;
 }
 
 body {
-    font-family: var(--font-times);
+  font-family: "Times New Roman", Times, serif;
 }
