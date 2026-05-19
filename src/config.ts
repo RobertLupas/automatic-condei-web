@@ -14,6 +14,6 @@ export const site = {
   currentDescription: trimToLimit(currentEdition.description),
   currentChiefEditors: currentEdition.chiefEditors,
   currentTeam: currentEdition.team,
-  url: "https://revista.tpopoviciu.ro",
+  url: "https://automatic-condei.ro",
   language: "ro-RO",
 } as const;
