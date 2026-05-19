@@ -5,14 +5,14 @@
     "": {
       "name": "automatic-condei",
       "dependencies": {
-        "@astrojs/cloudflare": "^13.1.10",
+        "@astrojs/cloudflare": "^13.2.0",
         "@astrojs/sitemap": "^3.7.2",
-        "@tailwindcss/vite": "^4.2.2",
-        "astro": "^6.1.8",
-        "tailwindcss": "^4.2.2",
+        "@tailwindcss/vite": "^4.2.4",
+        "astro": "^6.1.9",
+        "tailwindcss": "^4.2.4",
       },
       "devDependencies": {
-        "wrangler": "^4.83.0",
+        "wrangler": "^4.84.1",
       },
     },
   },
