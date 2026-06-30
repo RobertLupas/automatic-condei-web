@@ -2,13 +2,13 @@
 
 Website for *Automatic Condei*, the student magazine of the ["Tiberiu Popoviciu" High-School of Computer Science](https://tpopoviciu.ro) in Cluj-Napoca. Lets visitors read the current issue and browse past editions.
 
-Built with [Astro](https://astro.build) and deployed to Cloudflare Workers via the Cloudflare adapter.
+Built with [Astro](https://astro.build) and deployed to Cloudflare Workers (without the Cloudflare adapter).
 
 ## Stack
 
 - Astro 7.0
 - Tailwind CSS 4
-- Cloudflare Workers (via `@astrojs/cloudflare`)
+- Cloudflare Workers
 - Bun as the package manager/runtime
 
 ## How content works
@@ -29,7 +29,7 @@ bun install
 bun dev
 ```
 
-Build & preview locally with Wrangler:
+Build & preview locally:
 
 ```bash
 bun run preview
@@ -38,4 +38,4 @@ bun run preview
 ## Notes
 
 - Tailwind color classes for the edition accent colors are dynamically built from the `color` field in `editions.json`, so they're whitelisted explicitly in `src/styles/global.css` via `@source inline(...)`. Otherwise Tailwind would purge them since they don't appear as static class names in the markup.
-- Images are served through Astro's built-in image service (`imageService: "compile"` for Cloudflare), not an external image CDN.
+- Images are served through Astro's built-in image service, not an external image CDN.

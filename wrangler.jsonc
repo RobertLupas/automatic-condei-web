@@ -1,4 +1,7 @@
 {
   "name": "automatic-condei-web",
-  "compatibility_date": "2026-04-28"
+  "compatibility_date": "2026-04-28",
+  "assets": {
+    "directory": "./dist"
+  }
 }
